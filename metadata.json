@@ -1,0 +1,5 @@
+{
+  "name": "Antor Vault",
+  "description": "A zero-knowledge encrypted personal vault with client-side encryption, secure file storage, and isolated AI chat.",
+  "requestFramePermissions": []
+}
